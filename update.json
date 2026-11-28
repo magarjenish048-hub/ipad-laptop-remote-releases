@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
-  "build": 7,
-  "url": "https://github.com/magarjenish048-hub/ipad-laptop-remote-releases/releases/download/v1.2.2/LaptopRemote.ipa",
-  "sha256": "2a49aa3b93fb3c8bc92b8c6a1c1d4b8790b7454b2a695dfc3796aba0f83c8d39",
-  "notes": "Built from commit 94f0174e713bdead08ff803dcd2246ffa3131df6"
+  "version": "1.2.3",
+  "build": 8,
+  "url": "https://github.com/magarjenish048-hub/ipad-laptop-remote-releases/releases/download/v1.2.3/LaptopRemote.ipa",
+  "sha256": "a3daac62d0824c75b58a636af0529cfac180f20aa9581376d32254abd6b1f375",
+  "notes": "Built from commit 12893abe51a2dde02b8fee177cfff759ed26d3db"
 }
